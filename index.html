@@ -104,34 +104,34 @@
   </div>
 </section>
 
-<!-- Quick info bar: schedule + location + free trial -->
-<section class="section section--compact section--light">
+<!-- Quick info strip -->
+<section class="info-strip">
   <div class="container">
-    <div class="facts-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.2rem;text-align:center;">
-      <div>
-        <div style="font-size:1.6rem;">📅</div>
-        <div style="font-weight:700;margin:0.3rem 0;" data-i18n="home_info_days">Do &amp; Sa</div>
-        <div style="color:#aaa;font-size:0.9rem;" data-i18n="home_info_time">18:00 – 19:30 Uhr</div>
+    <div class="info-grid">
+      <div class="info-item">
+        <div class="info-icon">📅</div>
+        <div class="info-value" data-i18n="home_info_days">Do &amp; Sa</div>
+        <div class="info-sub" data-i18n="home_info_time">18:00 – 19:30 Uhr</div>
       </div>
-      <div>
-        <div style="font-size:1.6rem;">📍</div>
-        <div style="font-weight:700;margin:0.3rem 0;" data-i18n="home_info_loc">Illnau-Effretikon</div>
-        <div style="color:#aaa;font-size:0.9rem;" data-i18n="home_info_addr">Kempttalstrasse 56, 8308</div>
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div class="info-value" data-i18n="home_info_loc">Illnau-Effretikon</div>
+        <div class="info-sub" data-i18n="home_info_addr">Kempttalstrasse 56, 8308</div>
       </div>
-      <div>
-        <div style="font-size:1.6rem;">👤</div>
-        <div style="font-weight:700;margin:0.3rem 0;" data-i18n="home_info_age">Ab 8 Jahren</div>
-        <div style="color:#aaa;font-size:0.9rem;" data-i18n="home_info_levels">Alle Level willkommen</div>
+      <div class="info-item">
+        <div class="info-icon">👤</div>
+        <div class="info-value" data-i18n="home_info_age">Ab 8 Jahren</div>
+        <div class="info-sub" data-i18n="home_info_levels">Alle Level willkommen</div>
       </div>
-      <div>
-        <div style="font-size:1.6rem;">🆓</div>
-        <div style="font-weight:700;margin:0.3rem 0;" data-i18n="home_info_trial">Probetraining</div>
-        <div style="color:#aaa;font-size:0.9rem;" data-i18n="home_info_trial_sub">Kostenlos &amp; unverbindlich</div>
+      <div class="info-item">
+        <div class="info-icon">🆓</div>
+        <div class="info-value" data-i18n="home_info_trial">Probetraining</div>
+        <div class="info-sub" data-i18n="home_info_trial_sub">Kostenlos &amp; unverbindlich</div>
       </div>
-      <div>
-        <div style="font-size:1.6rem;">📞</div>
-        <div style="font-weight:700;margin:0.3rem 0;"><a href="tel:+41795446728" style="color:inherit;">+41 79 544 67 28</a></div>
-        <div style="color:#aaa;font-size:0.9rem;" data-i18n="home_info_phone_sub">Jetzt anrufen</div>
+      <div class="info-item">
+        <div class="info-icon">📞</div>
+        <div class="info-value"><a href="tel:+41795446728">+41 79 544 67 28</a></div>
+        <div class="info-sub" data-i18n="home_info_phone_sub">Jetzt anrufen</div>
       </div>
     </div>
   </div>
@@ -142,34 +142,22 @@
   <div class="container">
     <h2 class="section-title" data-i18n="home_why_title">Warum Boxing Club Ladorisht?</h2>
     <p class="section-subtitle" data-i18n="home_why_sub">Mehr als nur Sport – ein Ort für persönliche Entwicklung</p>
-    <div class="card-grid">
-      <div class="card">
-        <div class="card-img-placeholder">🥊</div>
-        <div class="card-body">
-          <h3 class="card-title" data-i18n="feat1_title">Fitness &amp; Kraft</h3>
-          <p class="card-text" data-i18n="feat1_text">Boxen ist eines der effektivsten Ganzkörper-Workouts – du verbrennst Kalorien, baust Muskeln auf und verbesserst deine Ausdauer. Ideal für alle, die fit bleiben oder ihre Körperform verbessern möchten.</p>
-        </div>
+    <div class="flat-grid">
+      <div class="flat-card">
+        <h3 data-i18n="feat1_title">Fitness &amp; Kraft</h3>
+        <p data-i18n="feat1_text">Boxen ist eines der effektivsten Ganzkörper-Workouts – du verbrennst Kalorien, baust Muskeln auf und verbesserst deine Ausdauer. Ideal für alle, die fit bleiben oder ihre Körperform verbessern möchten.</p>
       </div>
-      <div class="card">
-        <div class="card-img-placeholder">🏋️</div>
-        <div class="card-body">
-          <h3 class="card-title" data-i18n="feat2_title">Erfahrene Trainer</h3>
-          <p class="card-text" data-i18n="feat2_text">Unsere Trainer sind erfahrene Box-Coaches mit langjähriger Wettkampferfahrung auf internationalem Niveau. Du lernst von den Besten – sicher, motivierend und auf dein Niveau abgestimmt.</p>
-        </div>
+      <div class="flat-card">
+        <h3 data-i18n="feat2_title">Erfahrene Trainer</h3>
+        <p data-i18n="feat2_text">Unsere Trainer sind erfahrene Box-Coaches mit langjähriger Wettkampferfahrung auf internationalem Niveau. Du lernst von den Besten – sicher, motivierend und auf dein Niveau abgestimmt.</p>
       </div>
-      <div class="card">
-        <div class="card-img-placeholder">🛡️</div>
-        <div class="card-body">
-          <h3 class="card-title" data-i18n="feat3_title">Selbstverteidigung</h3>
-          <p class="card-text" data-i18n="feat3_text">Boxen stärkt nicht nur den Körper, sondern auch das Selbstbewusstsein. Du lernst dich zu schützen und entwickelst mentale Stärke – wertvolle Fähigkeiten für den Alltag.</p>
-        </div>
+      <div class="flat-card">
+        <h3 data-i18n="feat3_title">Selbstverteidigung</h3>
+        <p data-i18n="feat3_text">Boxen stärkt nicht nur den Körper, sondern auch das Selbstbewusstsein. Du lernst dich zu schützen und entwickelst mentale Stärke – wertvolle Fähigkeiten für den Alltag.</p>
       </div>
-      <div class="card">
-        <div class="card-img-placeholder">🏆</div>
-        <div class="card-body">
-          <h3 class="card-title" data-i18n="feat4_title">Wettkampf &amp; Gemeinschaft</h3>
-          <p class="card-text" data-i18n="feat4_text">Wer möchte, kann an regionalen und internationalen Turnieren teilnehmen. Wer einfach Sport treiben will, findet bei uns eine starke, unterstützende Gemeinschaft.</p>
-        </div>
+      <div class="flat-card">
+        <h3 data-i18n="feat4_title">Wettkampf &amp; Gemeinschaft</h3>
+        <p data-i18n="feat4_text">Wer möchte, kann an regionalen und internationalen Turnieren teilnehmen. Wer einfach Sport treiben will, findet bei uns eine starke, unterstützende Gemeinschaft.</p>
       </div>
     </div>
   </div>
@@ -180,26 +168,22 @@
   <div class="container">
     <h2 class="section-title" data-i18n="home_for_title">Für wen ist Boxen?</h2>
     <p class="section-subtitle" data-i18n="home_for_sub">Boxen ist für jeden – unabhängig von Alter, Erfahrung oder Ziel</p>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;max-width:960px;margin:0 auto;">
-      <div style="padding:1.5rem;background:var(--clr-surface,#1a1a1a);border-radius:10px;">
-        <div style="font-size:1.8rem;margin-bottom:0.5rem;">👦👧</div>
-        <h3 style="font-size:1rem;margin-bottom:0.4rem;" data-i18n="home_for1_title">Kinder &amp; Jugendliche</h3>
-        <p style="color:#aaa;font-size:0.9rem;line-height:1.6;" data-i18n="home_for1_text">Ab 8 Jahren. Koordination, Disziplin und Selbstvertrauen – spielerisch und sicher vermittelt.</p>
+    <div class="flat-grid">
+      <div class="flat-card">
+        <h3 data-i18n="home_for1_title">Kinder &amp; Jugendliche</h3>
+        <p data-i18n="home_for1_text">Ab 8 Jahren. Koordination, Disziplin und Selbstvertrauen – spielerisch und sicher vermittelt.</p>
       </div>
-      <div style="padding:1.5rem;background:var(--clr-surface,#1a1a1a);border-radius:10px;">
-        <div style="font-size:1.8rem;margin-bottom:0.5rem;">💪</div>
-        <h3 style="font-size:1rem;margin-bottom:0.4rem;" data-i18n="home_for2_title">Fitness-Einsteiger</h3>
-        <p style="color:#aaa;font-size:0.9rem;line-height:1.6;" data-i18n="home_for2_text">Keine Vorkenntnisse nötig. Boxen als Fitnesstraining – für Ausdauer, Energie und eine bessere Körperform.</p>
+      <div class="flat-card">
+        <h3 data-i18n="home_for2_title">Fitness-Einsteiger</h3>
+        <p data-i18n="home_for2_text">Keine Vorkenntnisse nötig. Boxen als Fitnesstraining – für Ausdauer, Energie und eine bessere Körperform.</p>
       </div>
-      <div style="padding:1.5rem;background:var(--clr-surface,#1a1a1a);border-radius:10px;">
-        <div style="font-size:1.8rem;margin-bottom:0.5rem;">🎯</div>
-        <h3 style="font-size:1rem;margin-bottom:0.4rem;" data-i18n="home_for3_title">Ambitionierte Sportler</h3>
-        <p style="color:#aaa;font-size:0.9rem;line-height:1.6;" data-i18n="home_for3_text">Wettkampftraining auf hohem Niveau. Wir haben die Kontakte und Erfahrung, um dich bis in den Profiboxsport zu begleiten.</p>
+      <div class="flat-card">
+        <h3 data-i18n="home_for3_title">Ambitionierte Sportler</h3>
+        <p data-i18n="home_for3_text">Wettkampftraining auf hohem Niveau. Wir haben die Kontakte und Erfahrung, um dich bis in den Profiboxsport zu begleiten.</p>
       </div>
-      <div style="padding:1.5rem;background:var(--clr-surface,#1a1a1a);border-radius:10px;">
-        <div style="font-size:1.8rem;margin-bottom:0.5rem;">🧘</div>
-        <h3 style="font-size:1rem;margin-bottom:0.4rem;" data-i18n="home_for4_title">Stressabbau &amp; mentale Stärke</h3>
-        <p style="color:#aaa;font-size:0.9rem;line-height:1.6;" data-i18n="home_for4_text">Boxen ist ein effektiver Ausgleich zum Alltag. Du baust Stress ab, tankst neue Energie und stärkst deine mentale Belastbarkeit.</p>
+      <div class="flat-card">
+        <h3 data-i18n="home_for4_title">Stressabbau &amp; mentale Stärke</h3>
+        <p data-i18n="home_for4_text">Boxen ist ein effektiver Ausgleich zum Alltag. Du baust Stress ab, tankst neue Energie und stärkst deine mentale Belastbarkeit.</p>
       </div>
     </div>
   </div>
@@ -210,21 +194,21 @@
   <div class="container">
     <h2 class="section-title" data-i18n="home_location_title">Wo wir sind</h2>
     <p class="section-subtitle" data-i18n="home_location_sub">Gut erreichbar in Illnau-Effretikon – zwischen Winterthur und Zürich</p>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;max-width:800px;margin:0 auto;align-items:start;">
+    <div class="home-loc-grid">
       <div>
-        <p style="line-height:1.9;font-size:1rem;" data-i18n="home_location_text">Der Boxing Club Ladorisht befindet sich an der Kempttalstrasse 56 in Illnau-Effretikon, Kanton Zürich – gut erreichbar mit dem Auto und öffentlichen Verkehrsmitteln. Wir trainieren jeden Donnerstag und Samstag von 18:00 bis 19:30 Uhr. Das erste Training ist kostenlos und unverbindlich.</p>
-        <div style="margin-top:1.2rem;line-height:2;font-size:0.95rem;">
-          <div>📍 Kempttalstrasse 56, 8308 Illnau-Effretikon</div>
-          <div>📅 <span data-i18n="home_info_days">Do &amp; Sa</span>, 18:00 – 19:30 Uhr</div>
-          <div>📞 <a href="tel:+41795446728" style="color:var(--clr-accent,#e63000);">+41 79 544 67 28</a></div>
-          <div>✉️ <a href="mailto:boxingclubladorisht@hotmail.com" style="color:var(--clr-accent,#e63000);">boxingclubladorisht@hotmail.com</a></div>
+        <p data-i18n="home_location_text">Der Boxing Club Ladorisht befindet sich an der Kempttalstrasse 56 in Illnau-Effretikon, Kanton Zürich – gut erreichbar mit dem Auto und öffentlichen Verkehrsmitteln. Wir trainieren jeden Donnerstag und Samstag von 18:00 bis 19:30 Uhr. Das erste Training ist kostenlos und unverbindlich.</p>
+        <div class="home-loc-list">
+          <div><strong data-i18n="contact_address_lbl">Adresse</strong>: Kempttalstrasse 56, 8308 Illnau-Effretikon</div>
+          <div><strong data-i18n="home_info_days">Do &amp; Sa</strong>, 18:00 – 19:30 Uhr</div>
+          <div><a href="tel:+41795446728">+41 79 544 67 28</a></div>
+          <div><a href="mailto:boxingclubladorisht@hotmail.com">boxingclubladorisht@hotmail.com</a></div>
         </div>
       </div>
       <div>
         <iframe
           title="Boxing Club Ladorisht – Standort"
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2699.1!2d8.7195!3d47.4265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zS2VtcHR0YWxzdHJhc3NlIDU2LCA4MzA4IElsbG5hdS1FZmZyZXRpa29u!5e0!3m2!1sde!2sch!4v1"
-          width="100%" height="220" style="border:0;border-radius:8px;filter:grayscale(30%);"
+          width="100%" height="240" style="border:0;border-radius:8px;"
           allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
         </iframe>
       </div>
