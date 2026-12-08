@@ -345,18 +345,6 @@ footer ul a:hover { color: var(--color-primary); }
   gap: 1rem;
   margin-top: 1.5rem;
 }
-.instagram-embed-container {
-  width: 100%;
-  max-width: 540px;
-  background: #fafafa;
-  border: 1px solid #e0e0e0;
-  border-radius: var(--radius);
-  overflow: hidden;
-  min-height: 600px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 .instagram-link-fallback {
   display: inline-flex;
   align-items: center;
